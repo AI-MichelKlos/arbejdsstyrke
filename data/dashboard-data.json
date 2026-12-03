@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-01T22:04:38+01:00",
+    "checkedAt": "2026-12-03T09:42:57+01:00",
     "sourceStatus": {
       "AKU100K": {
         "state": "ok",
@@ -58,7 +58,7 @@
         "seniorer"
       ],
       "failed": [],
-      "checkedAt": "2026-12-01T22:04:38+01:00"
+      "checkedAt": "2026-12-03T09:42:57+01:00"
     }
   },
   "sections": {

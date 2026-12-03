@@ -1,3 +1,3 @@
 status: ok
-tid_utc: 2026-12-01T21:04:39Z
-dato_dk: 2026-12-01
+tid_utc: 2026-12-03T08:42:57Z
+dato_dk: 2026-12-03
