@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:47:53.441Z",
+  "generatedAt": "2026-12-16T03:53:31.924Z",
   "dashboard": "Seniorer på arbejdsmarkedet",
   "real": 6,
   "fallback": 0,
@@ -7,32 +7,32 @@
     {
       "id": "map",
       "real": true,
-      "bytes": 114245
+      "bytes": 114286
     },
     {
       "id": "age-chart",
       "real": true,
-      "bytes": 82445
+      "bytes": 82151
     },
     {
       "id": "trend-chart",
       "real": true,
-      "bytes": 75219
+      "bytes": 74649
     },
     {
       "id": "pension-chart",
       "real": true,
-      "bytes": 88075
+      "bytes": 88693
     },
     {
       "id": "degree-chart",
       "real": true,
-      "bytes": 74223
+      "bytes": 74081
     },
     {
       "id": "status-chart",
       "real": true,
-      "bytes": 134123
+      "bytes": 134708
     }
   ]
 }
