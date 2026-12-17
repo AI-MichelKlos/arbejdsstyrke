@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-16T18:47:09+01:00",
+    "checkedAt": "2026-12-17T14:58:58+01:00",
     "sourceStatus": {
       "AKU100K": {
         "state": "ok",
@@ -42,7 +42,7 @@
         "state": "ok",
         "source": "Jobindsats.dk / STAR",
         "dataset": "snr_arbstatus",
-        "latestPeriod": "2026M09",
+        "latestPeriod": "2026M10",
         "unit": "pct.",
         "seasonalAdjustment": "ikke relevant",
         "via": "AI-MichelKlos/Dashboard/data/senior-status.json"
@@ -58,7 +58,7 @@
         "seniorer"
       ],
       "failed": [],
-      "checkedAt": "2026-12-16T18:47:09+01:00"
+      "checkedAt": "2026-12-17T14:58:58+01:00"
     }
   },
   "sections": {
@@ -923,17 +923,17 @@
       ]
     },
     "seniors": {
-      "period": "2026M09",
+      "period": "2026M10",
       "items": [
         {
           "age": 55,
           "label": "55 år",
-          "employmentShare": 77.1
+          "employmentShare": 77.2
         },
         {
           "age": 56,
           "label": "56 år",
-          "employmentShare": 76.1
+          "employmentShare": 76.2
         },
         {
           "age": 57,
@@ -943,7 +943,7 @@
         {
           "age": 58,
           "label": "58 år",
-          "employmentShare": 74.4
+          "employmentShare": 74.5
         },
         {
           "age": 59,
@@ -958,12 +958,12 @@
         {
           "age": 61,
           "label": "61 år",
-          "employmentShare": 71.1
+          "employmentShare": 71.0
         },
         {
           "age": 62,
           "label": "62 år",
-          "employmentShare": 68.3
+          "employmentShare": 68.4
         },
         {
           "age": 63,
@@ -973,52 +973,52 @@
         {
           "age": 64,
           "label": "64 år",
-          "employmentShare": 56.7
+          "employmentShare": 56.9
         },
         {
           "age": 65,
           "label": "65 år",
-          "employmentShare": 48.5
+          "employmentShare": 48.8
         },
         {
           "age": 66,
           "label": "66 år",
-          "employmentShare": 41.7
+          "employmentShare": 41.9
         },
         {
           "age": 67,
           "label": "67 år",
-          "employmentShare": 31.6
+          "employmentShare": 32.0
         },
         {
           "age": 68,
           "label": "68 år",
-          "employmentShare": 25.1
+          "employmentShare": 25.2
         },
         {
           "age": 69,
           "label": "69 år",
-          "employmentShare": 20.7
+          "employmentShare": 21.0
         },
         {
           "age": 70,
           "label": "70 år",
-          "employmentShare": 16.7
+          "employmentShare": 16.8
         },
         {
           "age": 71,
           "label": "71 år",
-          "employmentShare": 13.8
+          "employmentShare": 14.1
         },
         {
           "age": 72,
           "label": "72 år",
-          "employmentShare": 11.4
+          "employmentShare": 11.5
         },
         {
           "age": 73,
           "label": "73 år",
-          "employmentShare": 9.7
+          "employmentShare": 9.8
         },
         {
           "age": 74,
